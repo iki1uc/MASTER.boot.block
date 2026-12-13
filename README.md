@@ -36,39 +36,30 @@ Ein flexibler, axiomischer Boot‑Kernel, der:
  
 ## Lizenz
 
-NO-USE LICENSE (NUL)
-Copyright (c) 2026 iki1uc
+NC · iki1uc · Eye Brain Open
+Copyright (c) 2026 iki1uc — Alle Rechte vorbehalten.
 
-Alle Rechte vorbehalten.
+Was heißt Open hier?
+Open heißt: Tür offen. Lesen offen. Mitmachen offen.
+Open heißt NICHT: Kopieren, Klonen, Forken, Verbreiten, Verkaufen offen.
 
-Es ist NICHT gestattet:
-- den Code zu kopieren
-- den Code zu klonen
-- den Code zu forken
-- den Code zu verbreiten
-- den Code zu verändern
-- den Code zu nutzen
-- den Code in andere Projekte zu integrieren
-- den Code kommerziell zu verwenden
-- den Code privat zu verwenden
-- den Code zu speichern oder zu archivieren
-- den Code zu analysieren oder zu dekompilieren
+Dieses Projekt ist NC — Non-Commercial — und proprietär.
+Kopieren, Klonen, Forken, Verbreiten, Modifizieren oder
+kommerzielles Nutzen ist ohne schriftliche Erlaubnis verboten.
 
-Nur der Urheber (iki1uc) hat Nutzungsrechte.
+Wer darf?
+1. Autor: iki1uc — darf alles: verwenden, verbreiten, erweitern.
+2. wieimmer — Server-Gruppe — darf in meinem Namen alles richtig machen,
+   weil sie Erlaubnis dazu hat.
+3. Partner — namentlich von iki1uc genannte Partner — dürfen in meinem Namen
+   alles richtig machen, weil sie Erlaubnis dazu haben.
 
-Jede Nutzung ohne ausdrückliche schriftliche Genehmigung ist verboten.
-# MASTER.boot.block
+Wer nicht unter 1, 2 oder 3 steht, darf nur lesen und mitmachen, nicht kopieren.
 
-Dieses Projekt ist urheberrechtlich geschützt.
+Server
+Server-Gruppe: wieimmer
+【entity-Discord¦canonical_name=Discord】: wie immer · offen
+Team: open
 
-**Kein Clone. Kein Fork. Keine Nutzung. Keine Weitergabe.**
-
-Alle Rechte liegen bei **wieimmer iki1uc**.
-* @iki1uc
-# Security Policy
-
-Dieses Projekt akzeptiert keine externen Beiträge, Analysen oder Sicherheitsmeldungen.
-
-Alle Rechte liegen bei **iki1uc**.
-
-
+Eye Brain Open · SAM führt · DEEP macht · PC befiehlt · PQ erinnert
+HALT = ZIEL · SEEK liest, ordnet, hängt an · Löscht nie
